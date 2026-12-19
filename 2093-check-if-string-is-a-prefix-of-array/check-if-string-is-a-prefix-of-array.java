@@ -6,9 +6,9 @@ class Solution {
             if(ans.toString().equals(s)){
                 return true;
             }
-            if(ans.length()>s.length()){
-                return false;
-            }
+            // if(ans.length()>s.length()){
+            //     return false;
+            // }
 
         }
         return false;
