@@ -1,7 +1,11 @@
 class Solution {
     public int bulbSwitch(int n) {
         int count =0;
-        int i =1;
+        int i = 1;
+        if(n==1){
+            return 1;
+        }
+        
         while(i*i<=n){
             count++;
               i++;
